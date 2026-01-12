@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu - IT3220</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+        
+        nav {
+            background-color: #8AAAE5;
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: 500;
+        }
+        
+        nav a:hover {
+            background-color: #6b8bc3;
+        }
+        
+        nav a.active {
+            background-color: #5a7ab8;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #8AAAE5;
+            padding-bottom: 10px;
+        }
+        
+        .content {
+            color: #666;
+            margin-top: 20px;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+        
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="about.html" class="active">Giới thiệu</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <h1>Giới thiệu</h1>
+        <div class="content">
+            <h2 style="color: #8AAAE5; margin-top: 20px;">Về Lab 01</h2>
+            <p>Lab 01 là bài thực hành đầu tiên trong môn học IT3220 - Lập trình Web.</p>
+            
+            <h2 style="color: #8AAAE5; margin-top: 25px;">Mục tiêu học tập</h2>
+            <p>Sinh viên sẽ làm quen với:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>Ngôn ngữ PHP và cách hoạt động của Web Server</li>
+                <li>Cấu trúc website cơ bản với HTML</li>
+                <li>Phương thức GET và POST</li>
+                <li>Cách debug và quan sát HTTP requests</li>
+            </ul>
+            
+            <h2 style="color: #8AAAE5; margin-top: 25px;">Thông tin môn học</h2>
+            <p><strong>Mã môn:</strong> IT3220</p>
+            <p><strong>Tên môn:</strong> Lập trình Web với PHP</p>
+            <p><strong>Khoa:</strong> Công nghệ thông tin</p>
+            <p><strong>Trường:</strong> Đại học Công nghệ Đông Á</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p><strong>Nhóm:</strong> Loppy đang yêu</p>
+        <p><strong>Lớp:</strong> IT3220</p>
+        <p>&copy; 2024 - Đại học Công nghệ Đông Á</p>
+    </footer>
+</body>
+</html>
